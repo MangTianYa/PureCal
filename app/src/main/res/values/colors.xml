@@ -4,5 +4,5 @@
     <color name="pixel_blue_light">#D3E3FD</color>
     <color name="pixel_surface">#FDFBFF</color>
     <color name="pixel_surface_dark">#121316</color>
-    <color name="icon_background">#FDFBFF</color>
+    <color name="icon_background">#FFFFFF</color>
 </resources>
